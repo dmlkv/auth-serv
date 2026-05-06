@@ -28,3 +28,5 @@ func main() {
 	fmt.Printf("Auth service sterted on %s\n", addr)
 	log.Fatal(http.ListenAndServe(addr, nil))
 }
+
+

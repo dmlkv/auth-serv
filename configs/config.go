@@ -18,7 +18,7 @@ func LoadConfig() Config {
 		Port: getEnv("PORT", "8080"),
 		JWTSecret: getEnv("JWT_SECRET", "change-me-in-production"),
 		TokenTTL: 60 * time.Minute,
-		DatabaseDSN: getEnv("DATABASE_DSN", "postgres://postgres:postgres@localhost:5432/authdb?sslmode=disable"),
+		DatabaseDSN: getEnv("DATABASE_DSN", "postgres://postgres:postgres@localhost:5434/authdb?sslmode=disable"),
 	}
 }
 
